@@ -277,7 +277,7 @@ scalar_ssstr(cstr haystack, usz haystack_len, cstr needle, usz needle_len);
 /**********************************************/
 /**********************************************/
 /**********************************************/
-#ifndef INCLUDE_LIBMEM_STANDALONE_MEM_SCALAR_MEM_H
+#ifndef LIBMEM_STANDALONE_INCLUDE_MEM_SCALAR_MEM_H
 static void*
 scalar_mcpy(void *dst, const void *src, usz len)
 {
@@ -687,7 +687,7 @@ scalar_mmem(const void *haystack, usz hlen, const void *needle, usz nlen)
 
 	return (void *)0;
 }
-#endif /* INCLUDE_LIBMEM_STANDALONE_MEM_SCALAR_MEM_H */
+#endif /* LIBMEM_STANDALONE_INCLUDE_MEM_SCALAR_MEM_H */
 
 /*************************************\
 * [Scalar] String Prototypes (Normal) *
